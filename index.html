@@ -126,7 +126,12 @@ td.amt{font-weight:700;color:var(--navy);white-space:nowrap}
 @media(max-width:860px){.board{grid-template-columns:1fr}}
 
 /* gallery */
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;grid-auto-flow:dense}
+.sib{display:flex;align-items:center;gap:18px;margin:26px 0 6px;padding:18px 22px;border-radius:20px;background:linear-gradient(120deg,var(--navy),#2b4a8a);color:#fff;box-shadow:0 14px 34px rgba(20,35,63,.18)}
+.sib .tag{flex:none;background:var(--gold,#e8b53c);color:#14233f;font-weight:800;border-radius:14px;padding:10px 14px;font-size:15px;line-height:1.1;text-align:center}
+.sib b{display:block;font-size:17px;margin-bottom:2px}
+.sib span{font-size:14px;opacity:.88}
+@media(max-width:560px){.sib{flex-direction:column;align-items:flex-start}}
 .ph{aspect-ratio:4/3;border-radius:20px;background:linear-gradient(135deg,#dfe7f4,#f6efe0);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:13.5px;font-weight:600;border:1px solid var(--line);overflow:hidden;position:relative}
 .ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform .6s ease}
 .ph:hover img{transform:scale(1.05)}
@@ -262,6 +267,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="kick reveal" data-en="School fees" data-sw="Ada ya shule">School fees</div>
     <h2 class="reveal" data-en="Clear fees, no surprises" data-sw="Ada wazi, bila mshangao">Clear fees, no surprises</h2>
     <p class="sublead reveal" data-en="School fees for 2027. The same fee applies to every nursery and primary class." data-sw="Ada za shule kwa mwaka 2027. Ada ni moja kwa madarasa yote ya awali na msingi.">School fees for 2027. The same fee applies to every nursery and primary class.</p>
+    <div class="sib reveal"><div class="tag">TSh<br/>200,000</div><div><b data-en="Sibling discount for 2027" data-sw="Punguzo kwa ndugu, 2027">Sibling discount for 2027</b><span data-en="Enrol a second child from the same family and get TSh 200,000 off their school fees." data-sw="Sajili mtoto wa pili kutoka familia moja upate punguzo la TSh 200,000 kwenye ada yake.">Enrol a second child from the same family and get TSh 200,000 off their school fees.</span></div></div>
     <div class="fees reveal">
       <table>
         <thead><tr><th data-en="Per year (2027)" data-sw="Kwa mwaka (2027)">Per year (2027)</th><th data-en="Day scholar" data-sw="Kutwa">Day scholar</th><th data-en="Boarding" data-sw="Bweni">Boarding</th></tr></thead>
@@ -283,7 +289,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <tr><td>30 Aug 2027</td><td class="amt">TSh 300,000</td><td class="amt">TSh 600,000</td></tr>
         </tbody>
       </table>
-      <div class="note" data-en="Fees are paid on or before each date and are not refundable. Siblings: ask the bursar's office about the sibling discount. For payment details, call or WhatsApp the school office directly." data-sw="Ada hulipwa kabla au siku ya tarehe husika na hazirudishwi. Ndugu wanaosoma pamoja: uliza ofisi ya mhasibu kuhusu punguzo. Kwa maelekezo ya malipo, piga simu au WhatsApp ofisi ya shule moja kwa moja.">Fees are paid on or before each date and are not refundable. Siblings: ask the bursar's office about the sibling discount. For payment details, call or WhatsApp the school office directly.</div>
+      <div class="note" data-en="Fees are paid on or before each date and are not refundable. For payment details, call or WhatsApp the school office directly." data-sw="Ada hulipwa kabla au siku ya tarehe husika na hazirudishwi. Kwa maelekezo ya malipo, piga simu au WhatsApp ofisi ya shule moja kwa moja.">Fees are paid on or before each date and are not refundable. For payment details, call or WhatsApp the school office directly.</div>
     </div>
   </div>
 </section>
@@ -313,13 +319,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section style="background:#fff">
   <div class="wrap">
     <div class="kick reveal" data-en="Gallery" data-sw="Picha">Gallery</div>
-    <h2 class="reveal" data-en="A look inside our school" data-sw="Tazama ndani ya shule yetu">A look inside our school</h2>
+    <h2 class="reveal" data-en="Learning, sports and trips" data-sw="Masomo, michezo na safari">Learning, sports and trips</h2>
     <div class="gallery">
+      <div class="ph big reveal"><img src="img/mikumi_trip.jpg" alt="School trip to Mikumi" loading="lazy"><span class="cap" data-en="School trip to Mikumi" data-sw="Safari ya shule Mikumi">School trip to Mikumi</span></div>
+      <div class="ph reveal"><img src="img/mikumi_airstrip.jpg" alt="At the Mikumi airstrip" loading="lazy"><span class="cap" data-en="At the Mikumi airstrip" data-sw="Uwanja wa ndege, Mikumi">At the Mikumi airstrip</span></div>
+      <div class="ph reveal"><img src="img/girls_team.jpg" alt="Our sports team" loading="lazy"><span class="cap" data-en="Our sports team" data-sw="Timu yetu ya michezo">Our sports team</span></div>
+      <div class="ph reveal"><img src="img/netball.jpg" alt="Ball games" loading="lazy"><span class="cap" data-en="Ball games" data-sw="Michezo ya mpira">Ball games</span></div>
+      <div class="ph reveal"><img src="img/football.jpg" alt="Football" loading="lazy"><span class="cap" data-en="Football" data-sw="Mpira wa miguu">Football</span></div>
+      <div class="ph reveal"><img src="img/running.jpg" alt="Games time" loading="lazy"><span class="cap" data-en="Games time" data-sw="Muda wa michezo">Games time</span></div>
       <div class="ph big reveal"><img src="img/music_class.jpg" alt="Music class" loading="lazy"><span class="cap" data-en="Music class" data-sw="Darasa la muziki">Music class</span></div>
       <div class="ph reveal"><img src="img/nursery_play.jpg" alt="Nursery" loading="lazy"><span class="cap" data-en="Nursery" data-sw="Chekechea">Nursery</span></div>
       <div class="ph reveal"><img src="img/music_duo.jpg" alt="Guitar &amp; violin" loading="lazy"><span class="cap" data-en="Guitar &amp; violin" data-sw="Gitaa na fidla">Guitar &amp; violin</span></div>
+      <div class="ph reveal"><img src="img/assembly.jpg" alt="Together in the hall" loading="lazy"><span class="cap" data-en="Together in the hall" data-sw="Pamoja ukumbini">Together in the hall</span></div>
       <div class="ph reveal"><img src="img/classroom.jpg" alt="Our classrooms" loading="lazy"><span class="cap" data-en="Our classrooms" data-sw="Madarasa yetu">Our classrooms</span></div>
-      <div class="ph reveal"><img src="img/campus_front.jpg" alt="Our campus" loading="lazy"><span class="cap" data-en="Our campus" data-sw="Shule yetu">Our campus</span></div>
       <div class="ph reveal"><img src="img/aerial.jpg" alt="Kilakala, Morogoro" loading="lazy"><span class="cap" data-en="Kilakala, Morogoro" data-sw="Kilakala, Morogoro">Kilakala, Morogoro</span></div>
     </div>
   </div>
